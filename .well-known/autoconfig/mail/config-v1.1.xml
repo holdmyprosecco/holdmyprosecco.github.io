@@ -2,13 +2,13 @@
   <emailProvider id="test">
     <incomingServer type="imap">
       <hostname>192.168.1.3</hostname>
-      <port>1143</port>
+      <port>10143</port>
       <socketType>plain</socketType>
       <username>%EMAILADDRESS%</username>
     </incomingServer>
     <outgoingServer type="smtp">
       <hostname>192.168.1.3</hostname>
-      <port>1025</port>
+      <port>10025</port>
       <socketType>plain</socketType>
       <username>%EMAILADDRESS%</username>
     </outgoingServer>
